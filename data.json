@@ -150,7 +150,7 @@
                 {
                     "name": "overviewer-v1.21.1-windows.zip",
                     "url": "https://github.com/GregoryAM-SP/The-Minecraft-Overviewer/releases/download/1.21.1/overviewer-v1.21.1-windows.zip",
-                    "download_count": 673
+                    "download_count": 677
                 },
                 {
                     "name": "overviewer-v1.21.1-LINUX.tar.xz",
@@ -178,7 +178,7 @@
                     "download_count": 0
                 }
             ],
-            "totalDownloads": 950
+            "totalDownloads": 954
         },
         {
             "tag": "1.21.0",
@@ -254,7 +254,7 @@
                 {
                     "name": "overviewer-v1.20.3.zip",
                     "url": "https://github.com/GregoryAM-SP/The-Minecraft-Overviewer/releases/download/v1.20.3/overviewer-v1.20.3.zip",
-                    "download_count": 380
+                    "download_count": 381
                 },
                 {
                     "name": "the-minecraft-overviewer-v1.20.3.zip",
@@ -267,7 +267,7 @@
                     "download_count": 0
                 }
             ],
-            "totalDownloads": 380
+            "totalDownloads": 381
         },
         {
             "tag": "v1.20.2",
